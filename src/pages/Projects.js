@@ -4,7 +4,7 @@ const projects = [
   {
     title: "Multiplayer wordle",
     description: "Wordle game where you can play with friends, compete in leaderboards and more..",
-    link: "https://multiplayer-wordle-react-ui.vercel.app/"
+    link: "https://quizzer-ui-bqfl.onrender.com/"
   },
   {
     title: "Shrinkin Shapes",
